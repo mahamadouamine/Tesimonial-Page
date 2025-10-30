@@ -1,0 +1,279 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: auto;
+    background-color: #ffffff;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%)
+}
+
+.partie-principale {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+}
+
+.en-tete {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 100px;
+    margin-bottom: 20px;
+    line-height: 60px;
+}
+
+.en-tete h1 {
+    font-size: 2.5rem;
+}
+
+.en-tete p {
+    font-size: 1.2rem;
+}
+
+.premiere-ligne,
+.deuxieme-ligne,
+.troisieme-ligne,
+.quatrieme-ligne {
+    display: flex;
+    gap: 20px;
+    width: 70%;
+    margin: 10px 0;
+}
+
+.premiere-carte {
+    border: solid 6px transparent;
+    width: 69%;
+    border-radius: 20px;
+    padding: 90px;
+    padding: 50px;
+    background-color: white;
+    background: linear-gradient(white, white) padding-box,
+        linear-gradient(90deg, #ff6b6b, #45b7d1, #f9ca24, #26de81) border-box;
+    border-right: none;
+    border-bottom: none;
+}
+
+.deuxieme-carte {
+    border: solid 6px transparent;
+    width: 30%;
+    border-radius: 20px;
+    padding: 50px;
+    background-color: white;
+    background: linear-gradient(white, white) padding-box,
+        linear-gradient(90deg, #4ecdc4, #ff6b6b, #45b7d1, #f9ca24, #a55eea, #26de81) border-box;
+    border-right: none;
+    border-bottom: none;
+}
+
+.troisieme-carte {
+    border: solid 6px transparent;
+    width: 33%;
+    border-radius: 20px;
+    padding: 50px;
+    background-color: white;
+    background: linear-gradient(white, white) padding-box,
+        linear-gradient(90deg, #4ecdc4, #ff6b6b, #45b7d1, #f9ca24, #a55eea, #26de81) border-box;
+    border-right: none;
+    border-bottom: none;
+}
+
+.quatrieme-carte {
+    border: solid 6px transparent;
+    width: 33%;
+    border-radius: 20px;
+    padding: 50px;
+    background-color: white;
+    background: linear-gradient(white, white) padding-box,
+        linear-gradient(90deg, #f9ca24, #ff6b6b, #4ecdc4, #45b7d1, #a55eea, #26de81) border-box;
+    border-right: none;
+    border-bottom: none;
+}
+
+.cinquieme-carte {
+    border: solid 6px transparent;
+    width: 69%;
+    border-radius: 20px;
+    padding: 90px;
+    padding: 50px;
+    background-color: white;
+    background: linear-gradient(white, white) padding-box,
+        linear-gradient(90deg, #a55eea, #4ecdc4, #ff6b6b, #45b7d1, #f9ca24, #26de81) border-box;
+    border-right: none;
+    border-bottom: none;
+}
+
+.sixieme-carte {
+    border: solid 6px transparent;
+    width: 30%;
+    border-radius: 20px;
+    padding: 50px;
+    background-color: white;
+    background: linear-gradient(white, white) padding-box,
+        linear-gradient(90deg, #26de81, #ff6b6b, #4ecdc4, #45b7d1, #f9ca24, #a55eea) border-box;
+    border-right: none;
+    border-bottom: none;
+}
+
+.septieme-carte {
+    border: solid 6px transparent;
+    width: 33%;
+    border-radius: 20px;
+    padding: 50px;
+    background-color: white;
+    background: linear-gradient(white, white) padding-box,
+        linear-gradient(90deg, #f9ca24, #ff6b6b, #4ecdc4, #45b7d1, #a55eea, #26de81) border-box;
+    border-right: none;
+    border-bottom: none;
+}
+
+.premiere-carte p,
+.deuxieme-carte p,
+.troisieme-carte p,
+.quatrieme-carte p,
+.cinquieme-carte p,
+.sixieme-carte p,
+.septieme-carte p {
+    font-size: 0.9rem;
+}
+
+.presentation h3 {
+    font-size: 1.2rem;
+}
+
+.presentation img {
+    width: 40px;
+}
+
+.cerclé-image {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background-color: #00dbde;
+}
+
+.personnage {
+    display: flex;
+    padding-bottom: 30px;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.presentation {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.merite span {
+    color: #ffd700;
+}
+
+/* -------------------------------------------------------------------- */
+
+@media (max-width:1440px) {
+
+    .premiere-ligne,
+    .deuxieme-ligne,
+    .troisieme-ligne,
+    .quatrieme-ligne {
+        width: 98%;
+    }
+
+    .premiere-carte,
+    .cinquieme-carte {
+        width: 66%;
+        padding-left: 16px;
+    }
+
+    .deuxieme-carte,
+    .sixieme-carte {
+        width: 34%;
+        padding-left: 16px;
+    }
+
+    .troisieme-carte,
+    .quatrieme-carte,
+    .septieme-carte {
+        width: 31.4%;
+        padding-left: 16px;
+    }
+}
+
+/* -------------------------------------------------------------------- */
+
+@media (max-width:768px) {
+
+    .premiere-ligne,
+    .deuxieme-ligne,
+    .troisieme-ligne,
+    .quatrieme-ligne {
+        display: flex;
+        flex-direction: column;
+        width: 95%;
+
+    }
+
+    .premiere-carte,
+    .deuxieme-carte,
+    .troisieme-carte,
+    .quatrieme-carte,
+    .cinquieme-carte,
+    .sixieme-carte,
+    .septieme-carte {
+        width: 100%;
+    }
+
+}
+
+/* -------------------------------------------------------------------- */
+
+@media (max-width:425px) {
+    .en-tete {
+        line-height: 20px;
+    }
+
+    .en-tete h1 {
+        font-size: 30px;
+    }
+
+    .en-tete p {
+        font-size: 18px;
+        text-align: center;
+        padding-top: 40px;
+    }
+
+    .personnage {
+        flex-direction: column;
+
+    }
+
+    .presentation {
+        flex-direction: column;
+    }
+
+    .text-aligne {
+        text-align: center;
+    }
+
+    .text-aligne p {
+        padding-top: 10px;
+    }
+
+    .merite {
+        padding-top: 20px;
+    }
+}
